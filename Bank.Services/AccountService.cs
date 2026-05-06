@@ -7,7 +7,7 @@ namespace Bank.Services
     public class AccountService : IAccountService
     {
 
-        AccountRepository accountRepository;
+        IAccountRepository accountRepository;
         public AccountService()
         {
             accountRepository = new AccountRepository(); 
