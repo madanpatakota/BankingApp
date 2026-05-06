@@ -6,19 +6,24 @@ namespace Bank.Services
     // //Write the some business 
     public class AccountService
     {
+
+        AccountRepository _accountRepository;
        
+        public AccountService() { 
+          _accountRepository = new AccountRepository();
+        }
 
         public string GetBalance(string AccountNum)
         {
-            AccountRepository accountRepository = new AccountRepository();
-            return accountRepository.GetBalance(AccountNum);
+            //_accountRepository  = new AccountRepository();
+            return this._accountRepository.GetBalance(AccountNum);
         }
 
        
         public void Deposit(string amount)
         {
-            AccountRepository accountRepository = new AccountRepository();
-            accountRepository.Deposit(amount);
+            //_accountRepository  = new AccountRepository(); 
+            this._accountRepository.Deposit(amount);
         }
     }
 }

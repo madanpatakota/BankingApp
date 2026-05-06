@@ -15,7 +15,8 @@ namespace Bank.App
 
            
             AccountController accountController = new AccountController();
-            accountController.GetBalance("HDFCBank12345");
+            string balance = accountController.GetBalance("HDFCBank12345");
+            Console.WriteLine(balance);
 
         }
     }
