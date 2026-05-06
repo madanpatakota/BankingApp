@@ -2,6 +2,7 @@
 {
     public class AccountRepository : IAccountRepository
     {
+        public AccountRepository() { }
 
         public string GetBalance(string AccountNumber)
         {

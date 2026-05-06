@@ -8,9 +8,9 @@ namespace Bank.Services
     {
 
         IAccountRepository accountRepository;
-        public AccountService()
+        public AccountService(IAccountRepository _accountRepository)
         {
-            accountRepository = new AccountRepository(); 
+            accountRepository = _accountRepository;
         }
 
         public string GetBalance(string AccountNum)
