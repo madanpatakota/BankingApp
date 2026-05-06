@@ -10,7 +10,7 @@ namespace Bank.Services
         AccountRepository accountRepository;
         public AccountService()
         {
-            accountRepository = new AccountRepository(); // Agaain problem here as Tightly couple system. 
+            accountRepository = new AccountRepository(); // Agaain problem here as Tightly couple system.  So create the abstractions.
         }
 
         public string GetBalance(string AccountNum)
