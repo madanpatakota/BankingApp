@@ -1,9 +1,7 @@
 ﻿namespace Bank.Repos
 {
-    public class AccountRepository
+    public class AccountRepository : IAccountRepository
     {
-
-       
 
         public string GetBalance(string AccountNumber)
         {

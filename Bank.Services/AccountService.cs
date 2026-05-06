@@ -4,13 +4,13 @@ using System;
 namespace Bank.Services
 {
     // //Write the some business 
-    public class AccountService
+    public class AccountService : IAccountService
     {
 
         AccountRepository accountRepository;
         public AccountService()
         {
-            accountRepository = new AccountRepository(); // Agaain problem here as Tightly couple system.  So create the abstractions.
+            accountRepository = new AccountRepository(); 
         }
 
         public string GetBalance(string AccountNum)
@@ -20,10 +20,10 @@ namespace Bank.Services
         }
 
 
-        public void Deposit(string amount)
-        {
-            //AccountRepository accountRepository = new AccountRepository();
-            accountRepository.Deposit(amount);
-        }
+        //public void Deposit(string amount)
+        //{
+        //    //AccountRepository accountRepository = new AccountRepository();
+        //    accountRepository.Deposit(amount);
+        //}
     }
 }
