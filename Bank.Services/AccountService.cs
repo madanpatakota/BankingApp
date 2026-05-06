@@ -4,7 +4,7 @@ using System;
 namespace Bank.Services
 {
     // //Write the some business 
-    public class AccountService
+    public class AccountService : IAccountService
     {
 
         AccountRepository _accountRepository;

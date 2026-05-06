@@ -5,16 +5,16 @@ namespace Bank.Controllers
     public class AccountController
     {
 
-        AccountService accountService;
-        public AccountController()
+        IAccountService _accountService;
+        public AccountController(IAccountService accountService)
         {
-            accountService = new AccountService();
+            _accountService = accountService;
         }
  
         public string GetBalance(string AccoutNum)
         {
             //AccountService accountService = new AccountService();
-            string msg =  accountService.GetBalance(AccoutNum);
+            string msg =  this._accountService.GetBalance(AccoutNum);
             return msg;
         }
 
